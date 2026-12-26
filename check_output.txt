@@ -1,0 +1,13 @@
+p 0 second 233/9000 third -143/6300
+p 1/4 second 83/12000 third -73/8400
+p 233/683 second 0 third -257/71715
+p 1 second -1/20 third 1/30
+Legendre and spectral checks through degree 54
+largest Bernstein coefficient 35786216136259/23482368000000 diameter margin 16897/51609600
+two invalid Bernstein certificates rejected
+Cartesian order 9 central cubic -0.00358362980442
+Cartesian order 12 central cubic -0.00358362980442
+cap 10^-8 energy ratio 0.76642656
+cap 10^-16 energy ratio 0.8832131898
+cap 10^-32 energy ratio 0.9416065949
+cap 10^-64 energy ratio 0.9708032974
